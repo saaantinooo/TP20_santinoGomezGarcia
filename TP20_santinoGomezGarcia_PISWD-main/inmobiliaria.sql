@@ -1,0 +1,20 @@
+CREATE TABLE viviendas (
+  id INT(3) AUTO_INCREMENT PRIMARY KEY,
+  tipo VARCHAR(15),
+  zona VARCHAR(15),
+  direccion VARCHAR(30),
+  dormitorios INT(1),
+  precio FLOAT(10,2),
+  tamano INT(5),
+  extras SET('Piscina', 'Jardin', 'Garage')
+);
+
+-- Inserta algunos datos de ejemplo para probar:
+INSERT INTO viviendas (tipo, zona, direccion, dormitorios, precio, tamano, extras) VALUES
+('Casa', 'Norte', 'Av. del Libertador 123', 3, 350000.00, 120, 'Piscina,Jardin'),
+('Depto', 'Centro', 'Corrientes 456', 2, 180000.00, 70, 'Garage'),
+('Casa', 'Sur', '9 de Julio 789', 4, 420000.00, 150, 'Jardin,Garage'),
+('Depto', 'Norte', 'Maipu 321', 1, 120000.00, 45, ''),
+('PH', 'Oeste', 'Rivadavia 1010', 2, 210000.00, 80, 'Jardin'),
+('Casa', 'Norte', 'Sucre 555', 3, 380000.00, 130, 'Piscina,Garage'),
+('Depto', 'Centro', 'Santa Fe 1234', 2, 200000.00, 75, 'Garage');
